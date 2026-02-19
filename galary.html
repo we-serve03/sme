@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galary | Suraj Mani Engineering Pvt Ltd</title>
+  <meta name="description" content="Project galary of Suraj Mani Engineering Pvt Ltd." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="loading-screen" class="loading-screen">
+    <div class="loading-content">
+      <p class="loading-brand">Suraj Mani Engineering Pvt Ltd</p>
+      <h2>Project Galary</h2>
+      <div class="loading-bar"><span></span></div>
+    </div>
+  </div>
+
+  <header id="site-header" class="site-header scrolled">
+    <div class="container header-wrap">
+      <a href="index.html" class="logo">Suraj Mani Engineering</a>
+      <nav class="desktop-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="services.html">Services</a>
+        <a href="galary.html">Gallery</a>
+        <a href="clients.html">Clients</a>
+        <a href="careers.html">Careers</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="icon-link" href="tel:+919876543210" aria-label="Call us">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6.62 10.79a15.46 15.46 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.11.37 2.3.56 3.58.56a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.85 21 3 13.15 3 3.99a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.28.19 2.47.56 3.58a1 1 0 0 1-.25 1.01l-2.19 2.21Z" />
+          </svg>
+        </a>
+        <a class="icon-link" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2Zm0 1.8A3.95 3.95 0 0 0 3.8 7.75v8.5a3.95 3.95 0 0 0 3.95 3.95h8.5a3.95 3.95 0 0 0 3.95-3.95v-8.5a3.95 3.95 0 0 0-3.95-3.95h-8.5Zm8.92 1.35a1.08 1.08 0 1 1 0 2.16 1.08 1.08 0 0 1 0-2.16ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 1.8a3.2 3.2 0 1 0 0 6.4 3.2 3.2 0 0 0 0-6.4Z" />
+          </svg>
+        </a>
+        <a class="icon-link" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M13.5 22v-8.2h2.76l.41-3.2H13.5V8.56c0-.93.26-1.56 1.6-1.56h1.71V4.14A22.9 22.9 0 0 0 14.32 4c-2.46 0-4.14 1.5-4.14 4.25v2.35H7.4v3.2h2.78V22h3.32Z" />
+          </svg>
+        </a>
+        <button id="menu-toggle" class="menu-toggle" aria-label="Open menu">&#9776;</button>
+      </div>
+    </div>
+
+    <nav id="mobile-menu" class="mobile-menu">
+      <div class="mobile-menu-inner">
+        <button id="mobile-menu-close" class="mobile-menu-close" type="button" aria-label="Close menu" onclick="window.closeMobileMenu && window.closeMobileMenu()">
+          &#10005;
+        </button>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="services.html">Services</a>
+        <a href="galary.html">Gallery</a>
+        <a href="clients.html">Clients</a>
+        <a href="careers.html">Careers</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section services">
+      <div class="container">
+        <p class="eyebrow">Our Projects</p>
+        <h1 style="font-size: clamp(2rem, 4vw, 3.7rem); margin-bottom: 1rem;">Project Galary</h1>
+        <p style="max-width: 900px; color: rgba(255, 255, 255, 0.85); line-height: 1.8;">
+          A quick look at our work across commercial, industrial, and infrastructure projects.
+        </p>
+      </div>
+    </section>
+
+    <section class="section gallery">
+      <div class="container">
+        <div class="gallery-grid">
+          <a class="gallery-item" href="#"><img src="images/group.avif" alt="Project Showcase 01" /><h3>Project Showcase 01</h3></a>
+          <a class="gallery-item" href="#"><img src="images/group.avif" alt="Project Showcase 02" /><h3>Project Showcase 02</h3></a>
+          <a class="gallery-item" href="#"><img src="images/group.avif" alt="Project Showcase 03" /><h3>Project Showcase 03</h3></a>
+          <a class="gallery-item" href="#"><img src="images/group.avif" alt="Project Showcase 04" /><h3>Project Showcase 04</h3></a>
+          <a class="gallery-item" href="#"><img src="images/group.avif" alt="Project Showcase 05" /><h3>Project Showcase 05</h3></a>
+          <a class="gallery-item" href="#"><img src="images/group.avif" alt="Project Showcase 06" /><h3>Project Showcase 06</h3></a>
+          <a class="gallery-item" href="#"><img src="images/group.avif" alt="Project Showcase 07" /><h3>Project Showcase 07</h3></a>
+          <a class="gallery-item" href="#"><img src="images/group.avif" alt="Project Showcase 08" /><h3>Project Showcase 08</h3></a>
+          <a class="gallery-item" href="#"><img src="images/group.avif" alt="Project Showcase 09" /><h3>Project Showcase 09</h3></a>
+          <a class="gallery-item" href="#"><img src="images/group.avif" alt="Project Showcase 10" /><h3>Project Showcase 10</h3></a>
+          <a class="gallery-item" href="#"><img src="images/group.avif" alt="Project Showcase 11" /><h3>Project Showcase 11</h3></a>
+          <a class="gallery-item" href="#"><img src="images/group.avif" alt="Project Showcase 12" /><h3>Project Showcase 12</h3></a>
+          <a class="gallery-item" href="#"><img src="images/group.avif" alt="Project Showcase 13" /><h3>Project Showcase 13</h3></a>
+          <a class="gallery-item" href="#"><img src="images/group.avif" alt="Project Showcase 14" /><h3>Project Showcase 14</h3></a>
+          <a class="gallery-item" href="#"><img src="images/group.avif" alt="Project Showcase 15" /><h3>Project Showcase 15</h3></a>
+          <a class="gallery-item" href="#"><img src="images/group.avif" alt="Project Showcase 16" /><h3>Project Showcase 16</h3></a>
+          <a class="gallery-item" href="#"><img src="images/group.avif" alt="Project Showcase 17" /><h3>Project Showcase 17</h3></a>
+          <a class="gallery-item" href="#"><img src="images/group.avif" alt="Project Showcase 18" /><h3>Project Showcase 18</h3></a>
+          <a class="gallery-item" href="#"><img src="images/group.avif" alt="Project Showcase 19" /><h3>Project Showcase 19</h3></a>
+          <a class="gallery-item" href="#"><img src="images/group.avif" alt="Project Showcase 20" /><h3>Project Showcase 20</h3></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <h2>Engineered Comfort. Delivered with Precision.</h2>
+      <div class="footer-grid">
+        <div>
+          <h4>Quick Links</h4>
+          <a href="index.html#home">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="services.html">Services</a>
+          <a href="galary.html">Gallery</a>
+          <a href="careers.html">Careers</a>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <a href="services.html">HVAC</a>
+          <a href="services.html">VRF Systems</a>
+          <a href="services.html">AMC</a>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <p>Suraj Mani Engineering Pvt Ltd has delivered trusted HVAC and air conditioning solutions for 25 years.</p>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <a href="tel:+919876543210">+91 98765 43210</a>
+          <a href="mailto:info@surajmaniengineering.com">info@surajmaniengineering.com</a>
+        </div>
+      </div>
+      <p class="copy">Copyright 2026 Suraj Mani Engineering Pvt Ltd. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
